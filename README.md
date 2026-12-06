@@ -19,3 +19,9 @@ HTML va CSS yordamida yaratilgan shaxsiy portfolio sahifasi.
 ## Ishga tushirish
 
 `index.html` faylini brauzerda oching.
+
+## Fayllar
+
+- `index.html` — asosiy sahifa
+- `style.css` — dizayn
+- `About.html` — men haqimda alohida sahifa
